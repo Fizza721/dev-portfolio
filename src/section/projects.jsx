@@ -25,17 +25,10 @@ const projects = [
       "NovaCart is a modern e-commerce web application built with React.js. It allows users to browse available products and manage their shopping cart through a simple and user-friendly interface.",
     image: "/novacart.png",
     tags: ["React", "ReactRouter", "Tailwind"],
-    link: "https://novacartecommerce.netlify.app/",
-    github: "https://github.com/Fizza721/the-wild-oasis",
-  },
-  {
-    title: "usePopcorn",
-    description:
-      "usePopcorn is a movie discovery and watchlist app built with React. Search for movies, explore movie details, rate films, and keep track of watched movies. Built to practice React hooks, state management, reusable components, and API integration.",
-    image: "/usepopcorn.png",
-    tags: ["React", "OMDBApi"],
-    link: "https://usepopcorn-site.netlify.app/",
-    github: "https://github.com/Fizza721/usePopcorn",
+    // link: "https://novacartecommerce.netlify.app/",
+    // github: "https://github.com/Fizza721/the-wild-oasis",
+    link: "https://novacart-next.vercel.app/",
+    github: "https://github.com/Fizza721/novacart-next",
   },
 ];
 

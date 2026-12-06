@@ -1,9 +1,9 @@
-import { Github, Linkedin, Twitter } from "lucide-react";
+import { Github } from "lucide-react";
 
 const socialLinks = [
   { icon: Github, href: "https://github.com/Fizza721", label: "GitHub" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
-  { icon: Twitter, href: "#", label: "Twitter" },
+  // { icon: Linkedin, href: "#", label: "LinkedIn" },
+  //{ icon: Twitter, href: "#", label: "Twitter" },
 ];
 
 const footerLinks = [
